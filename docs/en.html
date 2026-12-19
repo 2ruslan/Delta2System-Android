@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Delta2System · Privacy policy</title>
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="uk" href="./">
+<link rel="alternate" hreflang="en" href="en.html">
+</head>
+<body>
+<header><nav><strong><svg aria-hidden="true" width="32" height="32" viewBox="0 0 48 48" fill="#62e7bb" fill-rule="evenodd"><path d="M24 6L44 40H4ZM24 17L14 34H34ZM24 25l3 6h-6Z"/></svg>Delta2System</strong>
+<a lang="uk" href="./">Українська</a></nav></header>
+<main>
+<h1>Privacy policy</h1>
+<small>Updated <time datetime="2026-12-19">19 December 2026</time> · Android</small>
+<aside>Motion detection works on your device. You choose whether to send photos to Telegram and whether the linked chat can control the camera.</aside>
+<section>
+<h2>Camera and motion detection</h2>
+<p>Delta2System uses your Android camera for live preview and motion detection. The <a href="https://github.com/2ruslan/DeltaMotion">DeltaMotion</a> library processes frames on your device. Without Telegram connected, camera frames stay on your phone. The app does not record audio, create a video archive or save photos to your gallery.</p>
+<p>If you enable background monitoring, the camera can run while the screen is off. Stop it in the app or from the notification. If you enable startup after reboot, Android 8–10 may start the camera after the first unlock. Android 11 and later require a tap on the notification. Turn off the startup setting separately to cancel future starts.</p>
+</section>
+<section>
+<h2>Connecting your Telegram bot</h2>
+<p>If you connect your own bot, the app communicates directly with the Telegram Bot API over HTTPS. It uses the token to authenticate, retrieves the bot username and reads incoming bot messages to find the pairing code. You verify the recipient’s name and ID in a private chat. Use a dedicated bot for the camera.</p>
+<p>During pairing or polling, the bot may receive messages from other users. The app does not archive messages. Once paired, it accepts commands only from the verified user in the selected private chat.</p>
+</section>
+<section>
+<h2>What can leave your device</h2>
+<p><strong>Motion photos.</strong> If you enable automatic alerts, the app sends a photo, timestamp, motion level and chat ID to Telegram when it detects movement. Photos may show faces or surroundings. Background monitoring allows this even when the screen is off.</p>
+<p><strong>Bot controls.</strong> With separate permission, the chat can request a timestamped photo, change settings, switch cameras or operate the torch. Replies may include detector status, settings, event count, selected camera, battery level, charging state and network type. Pausing or disabling automatic photos leaves <code>/photo</code> available. To prevent requests, disable bot controls or stop the camera.</p>
+<p>The developer does not receive copies on developer servers. The app has no advertising or analytics SDKs and does not sell data. Telegram processes messages, photos and network data under its <a href="https://telegram.org/privacy">privacy policy</a>. Bot chats do not use end-to-end encryption.</p>
+</section>
+<section>
+<h2>Storage, security and deletion</h2>
+<p>Camera frames are processed in memory. A photo may wait in memory for delivery or a retry. Stopping the camera cancels pending delivery but cannot recall data already transmitted.</p>
+<p>The token, bot username, recipient name and ID, and Telegram permission settings are encrypted locally using a key in Android Keystore until you unlink the bot or clear app data. Detector, startup and alert settings stay on your device until you change them, clear app data or uninstall the app.</p>
+<p>To remove local pairing data, open Telegram settings in Delta2System and unlink the bot. Delivered photos and messages remain in Telegram under its retention rules. Delete them in the relevant chat. You can also revoke the token through @BotFather. The app does not create a separate Delta2System account.</p>
+</section>
+<section>
+<h2>Contact and policy updates</h2>
+<p>The developer of Delta2System is <a href="https://github.com/2ruslan">2ruslan</a>. Ask general privacy questions in <a href="https://github.com/2ruslan/Delta2System-Android/issues">GitHub Issues</a>. <strong>Posts are public.</strong> Do not post tokens, photos, chat IDs, logs or other personal information.</p>
+<p>GitHub Pages hosts this page. GitHub logs visitors’ IP addresses for security. The website and issues are subject to the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>. Updates to this policy will appear here with a revised date.</p>
+</section>
+</main>
+<footer><a href="https://github.com/2ruslan/Delta2System-Android">Delta2System · GitHub</a> · <code>delta2.system.delta2system</code></footer>
+</body>
+</html>
