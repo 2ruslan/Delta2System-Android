@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Delta2System · Background camera demonstration</title>
+<link rel="stylesheet" href="style.css">
+<style>
+main{max-width:62rem;display:grid;grid-template-columns:minmax(250px, .85fr) 1fr;gap:2rem;align-items:start}
+video{width:100%;max-height:80vh;display:block;background:#09161f;border-radius:14px}
+h1{font-size:2.1rem}li{margin-bottom:.6em}code{font-size:.86rem}
+@media(max-width:700px){main{grid-template-columns:1fr;gap:.2rem}video{max-height:64vh}}
+</style>
+</head>
+<body>
+<header><nav><strong>Delta2System · Android</strong><a href="en.html">Privacy policy</a></nav></header>
+<main>
+<div><video src="camera-demo.mp4" controls playsinline preload="metadata" aria-label="Screen recording of starting and stopping background camera detection"></video>
+<p><a href="camera-demo.mp4">Open the MP4 directly</a></p></div>
+<div><small>Version 2.0.0 · Android 14</small>
+<h1>Motion detection in the background</h1>
+<code>FOREGROUND_SERVICE_CAMERA</code>
+<p>Delta2System continuously analyzes camera frames on the device. Interrupting capture when the user leaves the app would cause missed motion events.</p>
+<ol>
+<li>The user starts the camera and selects <b>Run in background</b>.</li>
+<li>After confirmation, the user returns to the Android home screen. The camera service keeps analyzing frames.</li>
+<li>The user opens the notification shade and selects <b>Stop camera</b> to end the session.</li>
+</ol>
+<p><small>Recorded in an offline demonstration build on an Android emulator with a virtual room. The demo allows screen recording of the consent dialog. The production build protects this dialog from capture. Camera and notification permissions were granted before recording. No audio or Telegram account is used.</small></p>
+</div>
+</main>
+</body>
+</html>
